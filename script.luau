@@ -4,7 +4,12 @@ LocalPlayer = Players.LocalPlayer
 local Window = Rayfield:CreateWindow({
 	name = "carlos-utils",
 	subtitle = "By: @carlosbuenagent",
+	LoadingTitle = "Carlos-Utils",
+	LoadingSubtitle = "By: @carlosbuenagent",
+	ToggleUIKeybind = "K",
+	ScriptID = "sid_auk63ft8rdt7",
 })
+
 --Tab de cosas principas
 local Tab = Window:CreateTab({
 	name = "Main"
@@ -141,5 +146,7 @@ TabSettings:CreateDropdown({
 
 Window:Notify({
 	title = "Carlos-Utils",
-	content = "Bienvenido a Carlos-Utils, este script es indie, y fue hecho por amor :)"
+	content = "Bienvenido a Carlos-Utils, este script es indie, y fue hecho por amor :)",
+	Image = "heart",
+	duration = 3,
 })
